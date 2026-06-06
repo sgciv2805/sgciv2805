@@ -1,3 +1,4 @@
+<!-- Profile README · github.com/sgciv2805 -->
 <!-- ════════════════════════ HEADER ════════════════════════ -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:0EA5E9&height=210&section=header&text=Sajal%20Garg&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Building%20the%20Agentic%20Future&descSize=20&descAlignY=58" alt="Sajal Garg" />
 
