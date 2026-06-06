@@ -26,13 +26,17 @@ Over **9 years** I've shipped across **AI, fintech, and Web3** — from ₹300Cr
 🎓 **ISB** MBA &nbsp;·&nbsp; **IIT (BHU), Varanasi** &nbsp;·&nbsp; 📍 Gurugram, India
 
 <!-- ════════════════════════ BUILDING ════════════════════════ -->
-## 🚀 What I'm Building
+## 🚀 What I've Built
 
-**🧩 [PrompTick](https://promptick.ai) — AI Prompt Engineering, Testing & Deployment platform**
-Built 0→1, solo. A multi-tenant SaaS with async job orchestration, RBAC, and proprietary **LLM-as-a-judge** evaluation running **1,000+ prompt ops/month across 50+ LLM providers** — cutting production bug resolution to under 15 minutes.
+**🎯 [PrompTick](https://promptick.ai) — prompt engineering platform for teams shipping AI in production**
+A multi-tenant SaaS I built 0→1. Author and version prompts in a playground, run them across **50+ LLM providers** side-by-side on identical work, score outputs with **LLM-as-a-judge** evaluation, and track token spend per task. Includes agentic workflows (LangGraph + Genkit + MCP), async job orchestration (BullMQ / Redis), organizations with RBAC, and credit-based billing — backed by a **115+ test** suite and deployed on Google Cloud Run.
+<br/>`Next.js 15` · `TypeScript` · `Firestore` · `Gemini` · `LangGraph` · `Redis` · `Cloud Run`
 
-**🏦 OQU AI — Head of Product (agentic AI for SME lending)**
-Leading product for multi-agent AI solutions serving enterprise clients across the **UK, Saudi Arabia, and Australia**. Drove **$500K+ ARR** within months, an AI-powered "Honesty Profile" that flags loan-application anomalies, and 80% less manual lead vetting through AI document extraction.
+**🏦 OQU AI — Head of Product · agentic AI for SME lending**
+Multi-agent AI solutions for enterprise lenders across the **UK, Saudi Arabia & Australia**. Drove **$500K+ ARR** within months, shipped an AI "Honesty Profile" that flags anomalies in loan applications, and cut manual lead vetting by **80%** with AI document extraction — under GDPR compliance.
+
+**🔢 [folder-tokenizer](https://github.com/sgciv2805/folder-tokenizer) — open-source LLM context tool**
+Count tokens across an entire folder using HuggingFace tokenizers — **15+ models**, nested folders, zip, PDF, DOCX, and image OCR — via CLI or a Streamlit UI. Built for anyone wrangling context budgets. &nbsp;`Python`
 
 <!-- ════════════════════════ WRITE ABOUT ════════════════════════ -->
 ## 🧠 What I Think & Write About
@@ -73,12 +77,6 @@ I build in public and write about the unglamorous reality of shipping intelligen
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Mixpanel](https://img.shields.io/badge/Mixpanel-7856FF?style=flat-square&logo=mixpanel&logoColor=white)
-
-<!-- ════════════════════════ FEATURED ════════════════════════ -->
-## 📌 Featured
-
-**🔢 [folder-tokenizer](https://github.com/sgciv2805/folder-tokenizer)** &nbsp;·&nbsp; `Python`
-Analyze token counts for every document in a folder using HuggingFace tokenizers. Supports **15+ models**, nested folders, zip files, PDF, DOCX, and image OCR — with both a CLI and a Streamlit UI. Built for anyone wrangling LLM context budgets.
 
 <!-- ════════════════════════ TRACK RECORD ════════════════════════ -->
 ## 📈 The Path Here
